@@ -1,0 +1,6 @@
+# Preprod environment overrides
+global:
+  namespace: preprod
+
+app:
+  replicas: 2
