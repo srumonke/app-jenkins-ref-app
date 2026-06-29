@@ -1,0 +1,6 @@
+# Dev environment overrides
+global:
+  namespace: dev
+
+app:
+  replicas: 1

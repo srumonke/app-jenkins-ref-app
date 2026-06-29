@@ -1,0 +1,7 @@
+# Base values for all environments
+global:
+  name: demo-app
+
+app:
+  image: nginx
+  port: 80

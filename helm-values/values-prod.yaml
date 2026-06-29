@@ -1,0 +1,6 @@
+# Production environment overrides
+global:
+  namespace: prod
+
+app:
+  replicas: 3
